@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-234227-4055-MurtySimonDiameterTwoCriticalGraphEdgeBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "32a9102296efeeeac6ca061a33476f1fa7a87e0f0ff6534eb144dff7b5ce3760",
+      "source": {
+        "revision": "55cab310e5484bfd0149b877ae1b5504ecd9afd4",
+        "path": "README.md",
+        "sha256": "2e02d08ae4868b03a520220c124ab12eb206fe9803af49572a99a06c0afccc3c",
+        "authors": [
+          "U. S. R. Murty",
+          "Ján Plesník"
+        ],
+        "locator": "Paul Erdős, On the combinatorial problems which I would most like to see solved (1981). Section VII, Miscellaneous Problems, page 15 of the Rényi Institute archival PDF, the paragraph beginning “Murty and Plesnik [67] conjectured”.",
+        "prior_credit": "Erdős attributes this edge bound to Murty and Plesník. Das and Fox report Plesník’s 1975 conjecture and its independent formulation by Murty and Simon. They relay Erdős’s account to Füredi tracing the question to Ore’s work in the 1960s. Füredi’s Theorem 1.2 applies to orders greater than a fixed threshold. Das and Fox’s Theorem 1.1 proves the bound and gives the equality classification for every order of at least three. A simple graph of diameter exactly two has at least three vertices."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $G$ be a finite simple undirected graph on $n$ vertices. Suppose $G$ has diameter exactly $2$ and deleting any one edge strictly increases its diameter. Must $G$ have at most $\\lfloor n^2/4\\rfloor$ edges?",
+          "title": "Murty–Simon Conjecture on the Edge Bound for Diameter-Two-Critical Graphs",
+          "value": "The target expresses a sharp edge bound for finite graphs in which every edge is essential to keeping all pairs of vertices within two steps. It includes bridge deletions and makes a single graph above the bound a counterexample to the original claim."
+        },
+        "zh": {
+          "statement": "设 $G$ 是一张有 $n$ 个顶点的有限无向简单图。若 $G$ 的直径恰为 $2$，且删去任意一条边都会严格增大其直径，那么 $G$ 的边数是否必定至多为 $\\lfloor n^2/4\\rfloor$？",
+          "title": "Murty–Simon 关于直径二临界图边数上界的猜想",
+          "value": "该目标刻画一类有限图的锐利边数上界。这类图中，每条边都是保持任意两点至多相隔两步所必需的，删去桥的情形也包含在内。任意一张超过上界且满足前提的图都可否证原猜想。"
+        }
+      }
+    }
+  }
 }
